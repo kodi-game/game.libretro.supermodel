@@ -1,0 +1,1 @@
+supermodel https://github.com/libretro/Libretro-Supermodel/archive/9b4aece23e968207b69dd662c0e5b7d2dbce39a9.tar.gz
