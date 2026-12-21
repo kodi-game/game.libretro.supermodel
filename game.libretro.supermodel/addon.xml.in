@@ -20,5 +20,6 @@
 		<license>GPLv3</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.supermodel</source>
+		<summary lang="en_GB">Sega - Model 3 (Supermodel)</summary>
 	</extension>
 </addon>
