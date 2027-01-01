@@ -4,7 +4,7 @@ Maintainer: wsnipex <wsnipex@a1.net>
 Build-Depends: debhelper (>= 9.0.0),
                cmake,
                kodi-addon-dev,
-               libretro-supermodel (>= 0.2.0) | supermodel (>= 0.2.0)
+               libretro-supermodel (>= 0.3.0) | supermodel (>= 0.3.0)
 Standards-Version: 3.9.8
 Section: libs
 

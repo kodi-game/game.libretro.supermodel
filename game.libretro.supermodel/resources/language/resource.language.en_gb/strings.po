@@ -23,3 +23,1597 @@ msgstr ""
 msgctxt "Addon Description"
 msgid "A port of the Supermodel Sega Model 3 arcade emulator to libretro.[CR][CR]Games must be MAME-style Model 3 ROM sets in zip files."
 msgstr ""
+
+# Empty string with ID 30000
+
+msgctxt "#30001"
+msgid "System"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Configure machine initialization and persistence."
+msgstr ""
+
+msgctxt "#30003"
+msgid "Automatic Initial NVRAM Setup"
+msgstr ""
+
+msgctxt "#30004"
+msgid "When no frontend .srm or valid standalone .nv exists, initialize supported games with Single, Stand Alone, or No Link and set Star Wars Trilogy Arcade to the Upright cabinet. Other EEPROM fields keep the factory values for that ROM set. Existing saves are never modified. Delete the game's .srm to regenerate this initial setup. Restart content to apply."
+msgstr ""
+
+msgctxt "#30005"
+msgid "Linked Cabinets"
+msgstr ""
+
+msgctxt "#30006"
+msgid "This game has no network board."
+msgstr ""
+
+msgctxt "#30007"
+msgid "Not Supported"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Auto Network Role Settings"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Total number of cabinets in the RetroArch Netplay session, including a relay or satellite where the game has one. 1 Cabinet / Disabled disconnects the network board. The host waits for this exact number before starting the emulated link; every instance must use the same value and the host starts first. Two- and three-cabinet sessions have been tested. Consoles that run in one session of the frontend are linked by Link Cable instead, whatever is set here. Changing it resets the machine."
+msgstr ""
+
+msgctxt "#30010"
+msgid "1 Cabinet / Disabled"
+msgstr ""
+
+msgctxt "#30011"
+msgid "2 Cabinets"
+msgstr ""
+
+msgctxt "#30012"
+msgid "3 Cabinets"
+msgstr ""
+
+msgctxt "#30013"
+msgid "4 Cabinets"
+msgstr ""
+
+msgctxt "#30014"
+msgid "5 Cabinets"
+msgstr ""
+
+msgctxt "#30015"
+msgid "6 Cabinets"
+msgstr ""
+
+msgctxt "#30016"
+msgid "7 Cabinets"
+msgstr ""
+
+msgctxt "#30017"
+msgid "8 Cabinets"
+msgstr ""
+
+msgctxt "#30018"
+msgid "9 Cabinets"
+msgstr ""
+
+msgctxt "#30019"
+msgid "10 Cabinets"
+msgstr ""
+
+msgctxt "#30020"
+msgid "11 Cabinets"
+msgstr ""
+
+msgctxt "#30021"
+msgid "12 Cabinets"
+msgstr ""
+
+msgctxt "#30022"
+msgid "13 Cabinets"
+msgstr ""
+
+msgctxt "#30023"
+msgid "14 Cabinets"
+msgstr ""
+
+msgctxt "#30024"
+msgid "15 Cabinets"
+msgstr ""
+
+msgctxt "#30025"
+msgid "16 Cabinets"
+msgstr ""
+
+msgctxt "#30026"
+msgid "17 Cabinets"
+msgstr ""
+
+msgctxt "#30027"
+msgid "Write this cabinet's link role and number into the game's NVRAM, whatever NVRAM Settings says, so no Service Menu visit is needed: the RetroArch host is the Master, clients are Slaves with their own number. In a session of linked consoles it goes by their order, and the last one becomes the relay if that is chosen. Disabled leaves the NVRAM alone. Changing it resets the machine."
+msgstr ""
+
+msgctxt "#30028"
+msgid "Disabled"
+msgstr ""
+
+msgctxt "#30029"
+msgid "Single"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Car 1 (Master)"
+msgstr ""
+
+msgctxt "#30031"
+msgid "Car 2 (Slave)"
+msgstr ""
+
+msgctxt "#30032"
+msgid "Car 3 (Slave)"
+msgstr ""
+
+msgctxt "#30033"
+msgid "Car 4 (Slave)"
+msgstr ""
+
+msgctxt "#30034"
+msgid "Car 5 (Slave)"
+msgstr ""
+
+msgctxt "#30035"
+msgid "Car 6 (Slave)"
+msgstr ""
+
+msgctxt "#30036"
+msgid "Car 7 (Slave)"
+msgstr ""
+
+msgctxt "#30037"
+msgid "Car 8 (Slave)"
+msgstr ""
+
+msgctxt "#30038"
+msgid "Car 9 (Slave)"
+msgstr ""
+
+msgctxt "#30039"
+msgid "Car 10 (Slave)"
+msgstr ""
+
+msgctxt "#30040"
+msgid "Car 11 (Slave)"
+msgstr ""
+
+msgctxt "#30041"
+msgid "Car 12 (Slave)"
+msgstr ""
+
+msgctxt "#30042"
+msgid "Car 13 (Slave)"
+msgstr ""
+
+msgctxt "#30043"
+msgid "Car 14 (Slave)"
+msgstr ""
+
+msgctxt "#30044"
+msgid "Car 15 (Slave)"
+msgstr ""
+
+msgctxt "#30045"
+msgid "Car 16 (Slave)"
+msgstr ""
+
+msgctxt "#30046"
+msgid "Live"
+msgstr ""
+
+msgctxt "#30047"
+msgid "No Link"
+msgstr ""
+
+msgctxt "#30048"
+msgid "Machine 1 (Master)"
+msgstr ""
+
+msgctxt "#30049"
+msgid "Machine 2 (Slave)"
+msgstr ""
+
+msgctxt "#30050"
+msgid "Machine 3 (Slave)"
+msgstr ""
+
+msgctxt "#30051"
+msgid "Machine 4 (Slave)"
+msgstr ""
+
+msgctxt "#30052"
+msgid "Satellite"
+msgstr ""
+
+msgctxt "#30053"
+msgid "Stand Alone"
+msgstr ""
+
+msgctxt "#30054"
+msgid "Cabinet 1 (Master)"
+msgstr ""
+
+msgctxt "#30055"
+msgid "Cabinet 2 (Slave)"
+msgstr ""
+
+msgctxt "#30056"
+msgid "Cabinet 3 (Slave)"
+msgstr ""
+
+msgctxt "#30057"
+msgid "Cabinet 4 (Slave)"
+msgstr ""
+
+msgctxt "#30058"
+msgid "Master"
+msgstr ""
+
+msgctxt "#30059"
+msgid "Slave"
+msgstr ""
+
+msgctxt "#30060"
+msgid "Relay"
+msgstr ""
+
+msgctxt "#30061"
+msgid "Seat A (Good) (Master)"
+msgstr ""
+
+msgctxt "#30062"
+msgid "Seat B (Evil) (Slave)"
+msgstr ""
+
+msgctxt "#30063"
+msgid "Seat C (Good) (Slave)"
+msgstr ""
+
+msgctxt "#30064"
+msgid "Seat D (Evil) (Slave)"
+msgstr ""
+
+msgctxt "#30065"
+msgid "Write this cabinet's link settings into the game's NVRAM, so no Service Menu visit is needed. Automatic makes the RetroArch host the master and gives every client its own number, or goes by the order in a session of linked consoles. All but Disabled take a cabinet that is not linked now off the link if it would wait for others. The machine is reset when the settings change, also once when a game has just set up a new NVRAM."
+msgstr ""
+
+msgctxt "#30066"
+msgid "Automatic"
+msgstr ""
+
+msgctxt "#30067"
+msgid "Cabinet 5 (Slave)"
+msgstr ""
+
+msgctxt "#30068"
+msgid "Cabinet 6 (Slave)"
+msgstr ""
+
+msgctxt "#30069"
+msgid "Cabinet 7 (Slave)"
+msgstr ""
+
+msgctxt "#30070"
+msgid "Cabinet 8 (Slave)"
+msgstr ""
+
+msgctxt "#30071"
+msgid "No link role settings are known for this game."
+msgstr ""
+
+msgctxt "#30072"
+msgid "Write this cabinet's number into the game's EEPROM, so no visit to its Test menu is needed: cabinets with the same number do not see each other. Automatic goes by the order in the session, with the RetroArch host first. A cabinet that gets another number also gets the car with that number. The machine is reset when the number changes, also once when a game has just set up a new EEPROM."
+msgstr ""
+
+msgctxt "#30073"
+msgid "Cabinet 1"
+msgstr ""
+
+msgctxt "#30074"
+msgid "Cabinet 2"
+msgstr ""
+
+msgctxt "#30075"
+msgid "Cabinet 3"
+msgstr ""
+
+msgctxt "#30076"
+msgid "Cabinet 4"
+msgstr ""
+
+msgctxt "#30077"
+msgid "Cabinet 5"
+msgstr ""
+
+msgctxt "#30078"
+msgid "Cabinet 6"
+msgstr ""
+
+msgctxt "#30079"
+msgid "Cabinet 7"
+msgstr ""
+
+msgctxt "#30080"
+msgid "Cabinet 8"
+msgstr ""
+
+msgctxt "#30081"
+msgid "NVRAM Settings"
+msgstr ""
+
+msgctxt "#30082"
+msgid "Let RetroArch manage the supported NVRAM settings for each game. When enabled, every displayed value is applied at startup and overrides later Service Menu changes. When disabled, the core does not modify these fields. Settings saved for other games are never reused. Restart content to apply."
+msgstr ""
+
+msgctxt "#30083"
+msgid "Country"
+msgstr ""
+
+msgctxt "#30084"
+msgid "Set the machine country stored in NVRAM."
+msgstr ""
+
+msgctxt "#30085"
+msgid "Japan"
+msgstr ""
+
+msgctxt "#30086"
+msgid "USA"
+msgstr ""
+
+msgctxt "#30087"
+msgid "Export (Default)"
+msgstr ""
+
+msgctxt "#30088"
+msgid "Australia"
+msgstr ""
+
+msgctxt "#30089"
+msgid "Difficulty"
+msgstr ""
+
+msgctxt "#30090"
+msgid "Set the operator difficulty stored in NVRAM."
+msgstr ""
+
+msgctxt "#30091"
+msgid "Very Easy"
+msgstr ""
+
+msgctxt "#30092"
+msgid "Medium Easy"
+msgstr ""
+
+msgctxt "#30093"
+msgid "Normal (Default)"
+msgstr ""
+
+msgctxt "#30094"
+msgid "Medium Hard"
+msgstr ""
+
+msgctxt "#30095"
+msgid "Very Hard"
+msgstr ""
+
+msgctxt "#30096"
+msgid "Normal"
+msgstr ""
+
+msgctxt "#30097"
+msgid "Medium Hard (Default)"
+msgstr ""
+
+msgctxt "#30098"
+msgid "Korea"
+msgstr ""
+
+msgctxt "#30099"
+msgid "Easy"
+msgstr ""
+
+msgctxt "#30100"
+msgid "Hard"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Harder"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Link Mode"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Set the native link mode stored in NVRAM. Native roles are independent of RetroArch host/client identity and Linked Cabinets. Auto Network Role Settings takes priority while enabled."
+msgstr ""
+
+msgctxt "#30104"
+msgid "Single (Default)"
+msgstr ""
+
+msgctxt "#30105"
+msgid "Car Number"
+msgstr ""
+
+msgctxt "#30106"
+msgid "Set the linked-cabinet car number stored in NVRAM."
+msgstr ""
+
+msgctxt "#30107"
+msgid "Car 1 (Default)"
+msgstr ""
+
+msgctxt "#30108"
+msgid "Car 2"
+msgstr ""
+
+msgctxt "#30109"
+msgid "Car 3"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Car 4"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Car 5"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Car 6"
+msgstr ""
+
+msgctxt "#30113"
+msgid "Car 7"
+msgstr ""
+
+msgctxt "#30114"
+msgid "Car 8"
+msgstr ""
+
+msgctxt "#30115"
+msgid "Car 9"
+msgstr ""
+
+msgctxt "#30116"
+msgid "Car 10"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Car 11"
+msgstr ""
+
+msgctxt "#30118"
+msgid "Car 12"
+msgstr ""
+
+msgctxt "#30119"
+msgid "Car 13"
+msgstr ""
+
+msgctxt "#30120"
+msgid "Car 14"
+msgstr ""
+
+msgctxt "#30121"
+msgid "Car 15"
+msgstr ""
+
+msgctxt "#30122"
+msgid "Car 16"
+msgstr ""
+
+msgctxt "#30123"
+msgid "Cabinet Type"
+msgstr ""
+
+msgctxt "#30124"
+msgid "Set the cabinet type stored in NVRAM."
+msgstr ""
+
+msgctxt "#30125"
+msgid "Deluxe"
+msgstr ""
+
+msgctxt "#30126"
+msgid "Twin (Default)"
+msgstr ""
+
+msgctxt "#30127"
+msgid "Vocal"
+msgstr ""
+
+msgctxt "#30128"
+msgid "Select the Daytona USA 2 vocal version stored in NVRAM."
+msgstr ""
+
+msgctxt "#30129"
+msgid "Dennis (Default)"
+msgstr ""
+
+msgctxt "#30130"
+msgid "Mitsuyoshi"
+msgstr ""
+
+msgctxt "#30131"
+msgid "Select Daytona USA 2 Power Edition's cabinet type stored in NVRAM."
+msgstr ""
+
+msgctxt "#30132"
+msgid "Special"
+msgstr ""
+
+msgctxt "#30133"
+msgid "Dennis"
+msgstr ""
+
+msgctxt "#30134"
+msgid "Mitsuyoshi (Default)"
+msgstr ""
+
+msgctxt "#30135"
+msgid "Set the operator difficulty level stored in NVRAM."
+msgstr ""
+
+msgctxt "#30136"
+msgid "Level 1"
+msgstr ""
+
+msgctxt "#30137"
+msgid "Level 2"
+msgstr ""
+
+msgctxt "#30138"
+msgid "Level 3"
+msgstr ""
+
+msgctxt "#30139"
+msgid "Level 4"
+msgstr ""
+
+msgctxt "#30140"
+msgid "Level 5"
+msgstr ""
+
+msgctxt "#30141"
+msgid "Level 6"
+msgstr ""
+
+msgctxt "#30142"
+msgid "Level 7"
+msgstr ""
+
+msgctxt "#30143"
+msgid "Level 8"
+msgstr ""
+
+msgctxt "#30144"
+msgid "Level 9 (Default)"
+msgstr ""
+
+msgctxt "#30145"
+msgid "Level 10"
+msgstr ""
+
+msgctxt "#30146"
+msgid "Level 11"
+msgstr ""
+
+msgctxt "#30147"
+msgid "Level 12"
+msgstr ""
+
+msgctxt "#30148"
+msgid "Level 13"
+msgstr ""
+
+msgctxt "#30149"
+msgid "Level 14"
+msgstr ""
+
+msgctxt "#30150"
+msgid "Level 15"
+msgstr ""
+
+msgctxt "#30151"
+msgid "Level 16"
+msgstr ""
+
+msgctxt "#30152"
+msgid "No Link (Default)"
+msgstr ""
+
+msgctxt "#30153"
+msgid "Machine Number"
+msgstr ""
+
+msgctxt "#30154"
+msgid "Set the linked machine number stored in NVRAM."
+msgstr ""
+
+msgctxt "#30155"
+msgid "Machine 1 (Default)"
+msgstr ""
+
+msgctxt "#30156"
+msgid "Machine 2"
+msgstr ""
+
+msgctxt "#30157"
+msgid "Machine 3"
+msgstr ""
+
+msgctxt "#30158"
+msgid "Machine 4"
+msgstr ""
+
+msgctxt "#30159"
+msgid "Asia"
+msgstr ""
+
+msgctxt "#30160"
+msgid "Set Harley-Davidson's time adjustment stored in NVRAM."
+msgstr ""
+
+msgctxt "#30161"
+msgid "+5 Seconds"
+msgstr ""
+
+msgctxt "#30162"
+msgid "+10 Seconds"
+msgstr ""
+
+msgctxt "#30163"
+msgid "+15 Seconds"
+msgstr ""
+
+msgctxt "#30164"
+msgid "+20 Seconds"
+msgstr ""
+
+msgctxt "#30165"
+msgid "-10 Seconds"
+msgstr ""
+
+msgctxt "#30166"
+msgid "-5 Seconds"
+msgstr ""
+
+msgctxt "#30167"
+msgid "Stand Alone (Default)"
+msgstr ""
+
+msgctxt "#30168"
+msgid "Cabinet Number"
+msgstr ""
+
+msgctxt "#30169"
+msgid "Set the linked cabinet number stored in NVRAM."
+msgstr ""
+
+msgctxt "#30170"
+msgid "Cabinet 1 (Default)"
+msgstr ""
+
+msgctxt "#30171"
+msgid "Deluxe (Default)"
+msgstr ""
+
+msgctxt "#30172"
+msgid "Standard"
+msgstr ""
+
+msgctxt "#30173"
+msgid "Level 5 (Default)"
+msgstr ""
+
+msgctxt "#30174"
+msgid "Standard (Default)"
+msgstr ""
+
+msgctxt "#30175"
+msgid "Provide Calibration Data"
+msgstr ""
+
+msgctxt "#30176"
+msgid "Apply validated title-specific calibration data at startup, overwriting calibration stored by the Service Menu."
+msgstr ""
+
+msgctxt "#30177"
+msgid "OFF (Default)"
+msgstr ""
+
+msgctxt "#30178"
+msgid "ON"
+msgstr ""
+
+msgctxt "#30179"
+msgid "Level 8 (Default)"
+msgstr ""
+
+msgctxt "#30180"
+msgid "Level 9"
+msgstr ""
+
+msgctxt "#30181"
+msgid "Set the linked cabinet or satellite identity stored in NVRAM."
+msgstr ""
+
+msgctxt "#30182"
+msgid "Twin Le Mans (Default)"
+msgstr ""
+
+msgctxt "#30183"
+msgid "Twin Normal"
+msgstr ""
+
+msgctxt "#30184"
+msgid "Special Car"
+msgstr ""
+
+msgctxt "#30185"
+msgid "Set the special car selection stored in NVRAM."
+msgstr ""
+
+msgctxt "#30186"
+msgid "McLaren"
+msgstr ""
+
+msgctxt "#30187"
+msgid "Skyline"
+msgstr ""
+
+msgctxt "#30188"
+msgid "Ferrari"
+msgstr ""
+
+msgctxt "#30189"
+msgid "Porsche"
+msgstr ""
+
+msgctxt "#30190"
+msgid "Mazda"
+msgstr ""
+
+msgctxt "#30191"
+msgid "Sauber"
+msgstr ""
+
+msgctxt "#30192"
+msgid "None (Default)"
+msgstr ""
+
+msgctxt "#30193"
+msgid "Christmas Mode"
+msgstr ""
+
+msgctxt "#30194"
+msgid "Set Magical Truck Adventure's Christmas mode stored in NVRAM."
+msgstr ""
+
+msgctxt "#30195"
+msgid "Off (Default)"
+msgstr ""
+
+msgctxt "#30196"
+msgid "On"
+msgstr ""
+
+msgctxt "#30197"
+msgid "Hardest"
+msgstr ""
+
+msgctxt "#30198"
+msgid "Easiest"
+msgstr ""
+
+msgctxt "#30199"
+msgid "Link Configuration"
+msgstr ""
+
+msgctxt "#30200"
+msgid "Master, Car 1"
+msgstr ""
+
+msgctxt "#30201"
+msgid "Slave, Car 2"
+msgstr ""
+
+msgctxt "#30202"
+msgid "Slave, Car 3"
+msgstr ""
+
+msgctxt "#30203"
+msgid "Slave, Car 4"
+msgstr ""
+
+msgctxt "#30204"
+msgid "Twin"
+msgstr ""
+
+msgctxt "#30205"
+msgid "Default View"
+msgstr ""
+
+msgctxt "#30206"
+msgid "Select Sega Rally 2's default driving view stored in NVRAM."
+msgstr ""
+
+msgctxt "#30207"
+msgid "Driver (Default)"
+msgstr ""
+
+msgctxt "#30208"
+msgid "Behind"
+msgstr ""
+
+msgctxt "#30209"
+msgid "Upright (Default)"
+msgstr ""
+
+msgctxt "#30210"
+msgid "Lever Feedback"
+msgstr ""
+
+msgctxt "#30211"
+msgid "Enable or disable Star Wars Trilogy Arcade's Deluxe cabinet lever feedback stored in NVRAM."
+msgstr ""
+
+msgctxt "#30212"
+msgid "ON (Default)"
+msgstr ""
+
+msgctxt "#30213"
+msgid "Disable"
+msgstr ""
+
+msgctxt "#30214"
+msgid "Level 10 (Default)"
+msgstr ""
+
+msgctxt "#30215"
+msgid "Seat"
+msgstr ""
+
+msgctxt "#30216"
+msgid "Set the linked Virtual On seat stored in NVRAM."
+msgstr ""
+
+msgctxt "#30217"
+msgid "Seat A (Good) (Default)"
+msgstr ""
+
+msgctxt "#30218"
+msgid "Seat B (Evil)"
+msgstr ""
+
+msgctxt "#30219"
+msgid "Seat C (Good)"
+msgstr ""
+
+msgctxt "#30220"
+msgid "Seat D (Evil)"
+msgstr ""
+
+msgctxt "#30221"
+msgid "Display Type"
+msgstr ""
+
+msgctxt "#30222"
+msgid "Set the cabinet display type stored in NVRAM."
+msgstr ""
+
+msgctxt "#30223"
+msgid "CRT (Default)"
+msgstr ""
+
+msgctxt "#30224"
+msgid "Projector"
+msgstr ""
+
+msgctxt "#30225"
+msgid "Sega Rally 2: Forest Course"
+msgstr ""
+
+msgctxt "#30226"
+msgid "Adds the unused sixth course of the ROMs to the courses of the Practice mode. It has no picture of its own there and shows that of Mountain. This changes the game's program. Requires restarting the content."
+msgstr ""
+
+msgctxt "#30227"
+msgid "Scud Race: Debug Menu"
+msgstr ""
+
+msgctxt "#30228"
+msgid "The Test button opens a hidden menu with tests of the Model 3's graphics hardware in place of the usual one, which is not available meanwhile. Only for the Australian version. This changes the game's program. Requires restarting the content."
+msgstr ""
+
+msgctxt "#30229"
+msgid "Link Cable"
+msgstr ""
+
+msgctxt "#30230"
+msgid "Connect the network boards of the cabinets that run together in one session of the frontend. Each console is one cabinet and the first is the Master. Linked Cabinets does not count then: it is for netplay between machines. Off runs every cabinet on its own. Changing it resets the machine."
+msgstr ""
+
+msgctxt "#30231"
+msgid "Enabled"
+msgstr ""
+
+msgctxt "#30232"
+msgid "Video"
+msgstr ""
+
+msgctxt "#30233"
+msgid "Configure graphics and rendering options."
+msgstr ""
+
+msgctxt "#30234"
+msgid "Internal Resolution"
+msgstr ""
+
+msgctxt "#30235"
+msgid "Render at higher internal resolution for improved image quality. Lower values reduce GPU load. 'Half' (248x192) recommended for low-end systems."
+msgstr ""
+
+msgctxt "#30236"
+msgid "Half (248x192) - Low-End Mobile"
+msgstr ""
+
+msgctxt "#30237"
+msgid "Native (496x384) - Recommended"
+msgstr ""
+
+msgctxt "#30238"
+msgid "2x (992x768)"
+msgstr ""
+
+msgctxt "#30239"
+msgid "3x (1488x1152)"
+msgstr ""
+
+msgctxt "#30240"
+msgid "4x (1984x1536)"
+msgstr ""
+
+msgctxt "#30241"
+msgid "8x (3968x3072)"
+msgstr ""
+
+msgctxt "#30242"
+msgid "Frame Timing Overlay"
+msgstr ""
+
+msgctxt "#30243"
+msgid "Show the per-frame timing overlay (PPC/Render/GPU/Total) and log timing averages. Costs an extra draw pass every frame, so leave it off unless you are profiling."
+msgstr ""
+
+msgctxt "#30244"
+msgid "2D Layer Upscaling Filter"
+msgstr ""
+
+msgctxt "#30245"
+msgid "Select the native Supermodel filter used to upscale internal 2D tile layers before they are composited with 3D. At native resolution Supermodel always uses Nearest. Takes effect after restarting content."
+msgstr ""
+
+msgctxt "#30246"
+msgid "Nearest"
+msgstr ""
+
+msgctxt "#30247"
+msgid "Biquintic"
+msgstr ""
+
+msgctxt "#30248"
+msgid "Bilinear (Default)"
+msgstr ""
+
+msgctxt "#30249"
+msgid "Bicubic"
+msgstr ""
+
+msgctxt "#30250"
+msgid "Renderer (Restart)"
+msgstr ""
+
+msgctxt "#30251"
+msgid "Which graphics API the core draws with. 'Auto' follows the frontend's video driver, so the core gets the renderer written for it; any other choice needs the frontend to run, or to be allowed to switch to, the driver of the same name. If the frontend refuses the context the core falls back to one it does offer, and says so in the log. Takes effect after restarting content."
+msgstr ""
+
+msgctxt "#30252"
+msgid "Auto"
+msgstr ""
+
+msgctxt "#30253"
+msgid "OpenGL"
+msgstr ""
+
+msgctxt "#30254"
+msgid "OpenGL (ARB2)"
+msgstr ""
+
+msgctxt "#30255"
+msgid "Vulkan"
+msgstr ""
+
+msgctxt "#30256"
+msgid "ARB2 Program Tier (Restart)"
+msgstr ""
+
+msgctxt "#30257"
+msgid "Which assembly programs the OpenGL (ARB2) renderer draws with. 'Auto' takes the highest tier the driver offers. 'ARB Assembly' runs with every vendor's driver; where the driver can, what has changed of a draw's parameters goes out in one call and vertices are written straight into a mapped ring. 'NVIDIA GPU Program 4' (GeForce 8 and later) sends a draw's parameters as one parameter buffer update, leaves out what is hidden or not seen before it is shaded, and can smooth the edges of polygons. 'NVIDIA GPU Program 5' (GeForce 400 and later) does so too, draws polygons that share their state in multi-draw-indirect batches and lets the GPU read their parameters itself. A tier the driver lacks falls back to the next one down, and the log says so. No other renderer uses this. Takes effect after restarting content."
+msgstr ""
+
+msgctxt "#30258"
+msgid "ARB Assembly"
+msgstr ""
+
+msgctxt "#30259"
+msgid "NVIDIA GPU Program 4"
+msgstr ""
+
+msgctxt "#30260"
+msgid "NVIDIA GPU Program 5"
+msgstr ""
+
+msgctxt "#30261"
+msgid "Edge Anti-Aliasing"
+msgstr ""
+
+msgctxt "#30262"
+msgid "Smooth the edges of polygons by how much of a pixel they cover, as the arcade hardware always did. Disable for sharper edges and a little more speed. Far cheaper than supersampling, which can be used with it. The OpenGL (ARB2) renderer's ARB Assembly tier and Direct3D 9 below shader model 3 cannot. Requires restarting the content."
+msgstr ""
+
+msgctxt "#30263"
+msgid "Quad Rendering"
+msgstr ""
+
+msgctxt "#30264"
+msgid "Draw four-sided polygons as such, as the hardware of the Model 3 did. Disabled, each is split into two triangles, which is faster but can bend its texture and shading along the diagonal. The Direct3D 9 and OpenGL (ARB2) renderers can do so with games of the Model 2, but not of the Model 3. Requires restarting the content."
+msgstr ""
+
+msgctxt "#30265"
+msgid "CRT Colour"
+msgstr ""
+
+msgctxt "#30266"
+msgid "Apply Supermodel's colour and gamma adaptation for the original arcade monitors. This is separate from a frontend CRT shader. Takes effect after restarting content."
+msgstr ""
+
+msgctxt "#30267"
+msgid "ARI/D93 (Japan)"
+msgstr ""
+
+msgctxt "#30268"
+msgid "PVM-20M2U/D93"
+msgstr ""
+
+msgctxt "#30269"
+msgid "BT.601 525/D93"
+msgstr ""
+
+msgctxt "#30270"
+msgid "BT.601 525/D65 (USA)"
+msgstr ""
+
+msgctxt "#30271"
+msgid "BT.601 625/D65 (Europe/Australia)"
+msgstr ""
+
+msgctxt "#30272"
+msgid "Supersampling"
+msgstr ""
+
+msgctxt "#30273"
+msgid "Anti-alias the picture with Supermodel's native supersampling: each output pixel is rendered from several internal samples. The scale applies on top of Internal Resolution: 2x uses 4 samples per pixel, 3x uses 9, and 8x uses 64. Higher values need much more GPU time and memory; where the GPU cannot do as many with the Internal Resolution there are fewer. Takes effect after restarting content."
+msgstr ""
+
+msgctxt "#30274"
+msgid "1x (Disabled, Default)"
+msgstr ""
+
+msgctxt "#30275"
+msgid "2x (4 Samples)"
+msgstr ""
+
+msgctxt "#30276"
+msgid "3x (9 Samples)"
+msgstr ""
+
+msgctxt "#30277"
+msgid "4x (16 Samples)"
+msgstr ""
+
+msgctxt "#30278"
+msgid "5x (25 Samples)"
+msgstr ""
+
+msgctxt "#30279"
+msgid "6x (36 Samples)"
+msgstr ""
+
+msgctxt "#30280"
+msgid "7x (49 Samples)"
+msgstr ""
+
+msgctxt "#30281"
+msgid "8x (64 Samples)"
+msgstr ""
+
+msgctxt "#30282"
+msgid "Aspect Ratio"
+msgstr ""
+
+msgctxt "#30283"
+msgid "Auto follows the Widescreen Hack: 16:9 while it is on, 4:3 otherwise. 4:3 keeps the original image and ignores the Widescreen Hack. 16:9 with the Widescreen Hack off stretches the 4:3 image to fill a wide screen. Applies while the game runs."
+msgstr ""
+
+msgctxt "#30284"
+msgid "4:3"
+msgstr ""
+
+msgctxt "#30285"
+msgid "16:9"
+msgstr ""
+
+msgctxt "#30286"
+msgid "Widescreen Hack"
+msgstr ""
+
+msgctxt "#30287"
+msgid "Enable widescreen rendering for supported games. May cause graphical glitches. 'Widescreen + Wide Background' also stretches the lower 2D background layer to fill the sides; HUD and upper overlays keep their original aspect ratio."
+msgstr ""
+
+msgctxt "#30288"
+msgid "Widescreen"
+msgstr ""
+
+msgctxt "#30289"
+msgid "Widescreen + Wide Background"
+msgstr ""
+
+msgctxt "#30290"
+msgid "Disable White Flash"
+msgstr ""
+
+msgctxt "#30291"
+msgid "Suppress the white screen some games show while they disable 3D rendering, for example between scenes, and the flash of each shot in The House of the Dead (first version) and Virtua Cop 2. Equivalent to standalone Supermodel's NoWhiteFlash setting and patch set. Requires restarting the content."
+msgstr ""
+
+msgctxt "#30292"
+msgid "Model 3 Timing Mode"
+msgstr ""
+
+msgctxt "#30293"
+msgid "60 Hz, the default of standalone Supermodel, runs smoothly with correct audio pitch on ordinary 60 Hz and 120 Hz displays; the game runs about 4% faster than the arcade. Native reports the real Model 3 refresh rate (57.524160 Hz) for displays that can follow it (VRR/FreeSync/G-Sync); on a fixed 60 Hz display RetroArch then speeds up and re-pitches the audio, or the picture judders. Requires restarting the content."
+msgstr ""
+
+msgctxt "#30294"
+msgid "60 Hz (Default)"
+msgstr ""
+
+msgctxt "#30295"
+msgid "57.524160 Hz (Native Model 3)"
+msgstr ""
+
+msgctxt "#30296"
+msgid "Show Crosshairs"
+msgstr ""
+
+msgctxt "#30297"
+msgid "Select which native Supermodel crosshair is displayed in light gun games. Automatic shows player 1's in The Lost World, Time Crisis, Time Crisis II and Crisis Zone, whose guns need an aim marker, and none in L.A. Machineguns and The Ocean Hunter, which draw their own."
+msgstr ""
+
+msgctxt "#30298"
+msgid "Player 1 Only"
+msgstr ""
+
+msgctxt "#30299"
+msgid "Player 2 Only"
+msgstr ""
+
+msgctxt "#30300"
+msgid "Players 1 & 2"
+msgstr ""
+
+msgctxt "#30301"
+msgid "Audio"
+msgstr ""
+
+msgctxt "#30302"
+msgid "Configure audio settings."
+msgstr ""
+
+msgctxt "#30303"
+msgid "Sound Enable"
+msgstr ""
+
+msgctxt "#30304"
+msgid "Enable or disable sound emulation. Disabling sound can significantly improve performance on slow hardware. Takes effect after restarting content."
+msgstr ""
+
+msgctxt "#30305"
+msgid "Sound Volume"
+msgstr ""
+
+msgctxt "#30306"
+msgid "Adjust overall sound volume."
+msgstr ""
+
+msgctxt "#30307"
+msgid "0%"
+msgstr ""
+
+msgctxt "#30308"
+msgid "10%"
+msgstr ""
+
+msgctxt "#30309"
+msgid "20%"
+msgstr ""
+
+msgctxt "#30310"
+msgid "30%"
+msgstr ""
+
+msgctxt "#30311"
+msgid "40%"
+msgstr ""
+
+msgctxt "#30312"
+msgid "50%"
+msgstr ""
+
+msgctxt "#30313"
+msgid "60%"
+msgstr ""
+
+msgctxt "#30314"
+msgid "70%"
+msgstr ""
+
+msgctxt "#30315"
+msgid "80%"
+msgstr ""
+
+msgctxt "#30316"
+msgid "90%"
+msgstr ""
+
+msgctxt "#30317"
+msgid "100%"
+msgstr ""
+
+msgctxt "#30318"
+msgid "110%"
+msgstr ""
+
+msgctxt "#30319"
+msgid "120%"
+msgstr ""
+
+msgctxt "#30320"
+msgid "130%"
+msgstr ""
+
+msgctxt "#30321"
+msgid "140%"
+msgstr ""
+
+msgctxt "#30322"
+msgid "150%"
+msgstr ""
+
+msgctxt "#30323"
+msgid "160%"
+msgstr ""
+
+msgctxt "#30324"
+msgid "170%"
+msgstr ""
+
+msgctxt "#30325"
+msgid "180%"
+msgstr ""
+
+msgctxt "#30326"
+msgid "190%"
+msgstr ""
+
+msgctxt "#30327"
+msgid "200%"
+msgstr ""
+
+msgctxt "#30328"
+msgid "Music Volume"
+msgstr ""
+
+msgctxt "#30329"
+msgid "Adjust DSB music volume (affects games with separate music board e.g. Sega Rally 2, Virtua Fighter 3)."
+msgstr ""
+
+msgctxt "#30330"
+msgid "Input"
+msgstr ""
+
+msgctxt "#30331"
+msgid "Configure input and control settings."
+msgstr ""
+
+msgctxt "#30332"
+msgid "Service / Test Button Mapping"
+msgstr ""
+
+msgctxt "#30333"
+msgid "Choose which buttons trigger the Service and Test (coin door) functions. With the sticks, R3 is Service, and Test, which opens the service menu, is R3 while L3 is held, so that neither stick opens it by accident."
+msgstr ""
+
+msgctxt "#30334"
+msgid "R3, Hold L3 + R3 (Stick Click)"
+msgstr ""
+
+msgctxt "#30335"
+msgid "L/R + L2/R2 (Shoulders)"
+msgstr ""
+
+msgctxt "#30336"
+msgid "Driving Controls Layout"
+msgstr ""
+
+msgctxt "#30337"
+msgid "Pad layout for driving games. L/R shift down/up and L2/R2 are analog brake/accelerator in every layout; in 4-speed games Y selects neutral and the D-Pad changes the view. The default layout also uses the right stick as an H-pattern gearbox (the diagonals up-left/down-left/up-right/down-right select gears 1-4); the others use it as a 4-gear gate (up/down/left/right select gears 1-4), as a sequential lever, or not at all. Changes apply immediately."
+msgstr ""
+
+msgctxt "#30338"
+msgid "Standard + H-pattern gearbox on right stick (Default)"
+msgstr ""
+
+msgctxt "#30339"
+msgid "Standard (L/R shift, triggers as pedals)"
+msgstr ""
+
+msgctxt "#30340"
+msgid "Standard + 4-gear gate on right stick"
+msgstr ""
+
+msgctxt "#30341"
+msgid "Standard + sequential on right stick"
+msgstr ""
+
+msgctxt "#30342"
+msgid "Gun Input Mode"
+msgstr ""
+
+msgctxt "#30343"
+msgid "Input source for the analog-gun games (The Lost World, Ocean Hunter, L.A. Machineguns). Hybrid accepts RetroArch Lightgun, Mouse and the left Analog Stick through one cursor per player, with the last moved source taking priority. Mouse + Analog Stick is the same without Lightgun, so the mouse moves the cursor relatively instead of following the system pointer. The other modes accept only the selected source. Changes take effect immediately."
+msgstr ""
+
+msgctxt "#30344"
+msgid "Hybrid (Lightgun / Mouse / Analog)"
+msgstr ""
+
+msgctxt "#30345"
+msgid "Lightgun"
+msgstr ""
+
+msgctxt "#30346"
+msgid "Mouse + Analog Stick"
+msgstr ""
+
+msgctxt "#30347"
+msgid "Mouse"
+msgstr ""
+
+msgctxt "#30348"
+msgid "Analog Stick Cursor"
+msgstr ""
+
+msgctxt "#30349"
+msgid "The Lost World: Off-Screen Reload Shortcut"
+msgstr ""
+
+msgctxt "#30350"
+msgid "The Lost World reloads by shooting off-screen, which a real light gun does by itself. With the shortcut, the Lightgun Reload input, the right mouse button and the pad's A button (or L when the shoulders are not Test/Service) also fire an off-screen shot without aiming away. Changes take effect immediately."
+msgstr ""
+
+msgctxt "#30351"
+msgid "The Lost World: Mouse Edge Reload"
+msgstr ""
+
+msgctxt "#30352"
+msgid "A mouse shot within 5% of the screen edge counts as an off-screen reload. Changes take effect immediately."
+msgstr ""
+
+msgctxt "#30353"
+msgid "Star Wars Trilogy Input Mode"
+msgstr ""
+
+msgctxt "#30354"
+msgid "Input source for the arcade yoke in Star Wars Trilogy Arcade. Hybrid accepts RetroArch Lightgun, Mouse and the left Analog Stick, with the last moved source taking priority, so the stick always returns to a stable centre. Mouse + Analog Stick is the same without Lightgun, so the mouse moves the yoke relatively instead of following the system pointer. The other modes accept only the selected source. Changes take effect immediately."
+msgstr ""
+
+msgctxt "#30355"
+msgid "Analog Stick"
+msgstr ""
+
+msgctxt "#30356"
+msgid "Star Wars Trilogy Upright X-Axis Inversion"
+msgstr ""
+
+msgctxt "#30357"
+msgid "Invert the horizontal analog input when Star Wars Trilogy Arcade's NVRAM cabinet type is Upright, matching that cabinet's axis orientation. Disable it when the frontend or the input device already applies the inversion. Changes take effect immediately."
+msgstr ""
+
+msgctxt "#30358"
+msgid "Force Feedback"
+msgstr ""
+
+msgctxt "#30359"
+msgid "Enable force feedback for racing games (requires compatible hardware)."
+msgstr ""
+
+msgctxt "#30360"
+msgid "Driving Steering Response"
+msgstr ""
+
+msgctxt "#30361"
+msgid "Applied only to driving games. Select the steering response curve; Progressive reduces sensitivity around the center while retaining the full output range."
+msgstr ""
+
+msgctxt "#30362"
+msgid "Linear"
+msgstr ""
+
+msgctxt "#30363"
+msgid "Progressive (Fine Center)"
+msgstr ""
+
+msgctxt "#30364"
+msgid "Driving Steering Output Range"
+msgstr ""
+
+msgctxt "#30365"
+msgid "Applied only to driving games. Scale steering around its center. Values below 100% reduce the emulated wheel range; values above 100% reach full lock with less physical stick travel."
+msgstr ""
+
+msgctxt "#30366"
+msgid "63% (30-80-D0)"
+msgstr ""
+
+msgctxt "#30367"
+msgid "Driving Accelerator Output Range"
+msgstr ""
+
+msgctxt "#30368"
+msgid "Applied only to driving games. Scale the accelerator from its zero rest position. Values below 100% reduce the maximum emulated pedal output; values above 100% reach full output with less physical trigger travel."
+msgstr ""
+
+msgctxt "#30369"
+msgid "75.3% (00-C0)"
+msgstr ""
+
+msgctxt "#30370"
+msgid "Driving Brake Output Range"
+msgstr ""
+
+msgctxt "#30371"
+msgid "Applied only to driving games. Scale the brake from its zero rest position. Values below 100% reduce the maximum emulated pedal output; values above 100% reach full output with less physical trigger travel."
+msgstr ""
+
+msgctxt "#30372"
+msgid "CPU"
+msgstr ""
+
+msgctxt "#30373"
+msgid "Configure CPU performance and emulation settings."
+msgstr ""
+
+msgctxt "#30374"
+msgid "Frame Skip"
+msgstr ""
+
+msgctxt "#30375"
+msgid "Skip rendering every N frames to reduce GPU load on slow hardware. 'Disabled' turns frame skipping off. Higher values improve speed at the cost of visual smoothness."
+msgstr ""
+
+msgctxt "#30376"
+msgid "Skip 1 (render every 2nd frame)"
+msgstr ""
+
+msgctxt "#30377"
+msgid "Skip 2 (render every 3rd frame)"
+msgstr ""
+
+msgctxt "#30378"
+msgid "Skip 3 (render every 4th frame)"
+msgstr ""
+
+msgctxt "#30379"
+msgid "PowerPC CPU Frequency"
+msgstr ""
+
+msgctxt "#30380"
+msgid "Adjust PowerPC CPU frequency to trade cycle accuracy for performance on low-end hardware. 'Auto' follows the game's stepping (66/100/166 MHz): a Stepping 2.x game such as Daytona 2 runs at 166 MHz, which is over twice the CPU work of 70 MHz. Underclocking is the single biggest performance lever on weak hardware, at the cost of cycle accuracy."
+msgstr ""
+
+msgctxt "#30381"
+msgid "Auto (Default)"
+msgstr ""
+
+msgctxt "#30382"
+msgid "25 MHz"
+msgstr ""
+
+msgctxt "#30383"
+msgid "33 MHz (Half Speed - Aggressive)"
+msgstr ""
+
+msgctxt "#30384"
+msgid "50 MHz (0.75x Speed)"
+msgstr ""
+
+msgctxt "#30385"
+msgid "66 MHz (Step 1.0 Default)"
+msgstr ""
+
+msgctxt "#30386"
+msgid "70 MHz (Fast - Underclocked)"
+msgstr ""
+
+msgctxt "#30387"
+msgid "100 MHz (Step 1.5 Default)"
+msgstr ""
+
+msgctxt "#30388"
+msgid "133 MHz (2.0x Base)"
+msgstr ""
+
+msgctxt "#30389"
+msgid "166 MHz (Step 2.x Default)"
+msgstr ""
+
+msgctxt "#30390"
+msgid "200 MHz (Max)"
+msgstr ""
+
+msgctxt "#30391"
+msgid "Emulation Threading"
+msgstr ""
+
+msgctxt "#30392"
+msgid "Select how Supermodel distributes emulation work across host CPU threads. Multi-threaded runs the sound and drive boards on worker threads; Multi-threaded + GPU also overlaps PowerPC emulation with graphics processing. With both, the picture of a Namco System 22 or 23 is drawn by several threads. This is independent of RetroArch's Threaded Video setting. Restart content to apply."
+msgstr ""
+
+msgctxt "#30393"
+msgid "Single Thread"
+msgstr ""
+
+msgctxt "#30394"
+msgid "Multi-threaded"
+msgstr ""
+
+msgctxt "#30395"
+msgid "Multi-threaded + GPU (Default)"
+msgstr ""
+
+msgctxt "#30396"
+msgid "JIT Recompiler"
+msgstr ""
+
+msgctxt "#30397"
+msgid "Run the PowerPC CPU through the recompiler (ARM and x86, of 32 and 64 bits). Disable to use the interpreter, the reference for correctness and debugging."
+msgstr ""
+
+msgctxt "#30398"
+msgid "Disabled (Interpreter)"
+msgstr ""

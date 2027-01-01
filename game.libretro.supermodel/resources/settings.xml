@@ -1,0 +1,4572 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+	<section id="game.libretro.supermodel">
+		<category id="system" label="30001" help="30002">
+			<group id="1">
+				<setting id="supermodel_initial_nvram_setup" type="string" label="30003" help="30004">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_unsupported" type="string" label="30005" help="30006">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_unsupported" type="string" label="30008" help="30006">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_daytona2" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+							<option label="30018">9</option>
+							<option label="30019">10</option>
+							<option label="30020">11</option>
+							<option label="30021">12</option>
+							<option label="30022">13</option>
+							<option label="30023">14</option>
+							<option label="30024">15</option>
+							<option label="30025">16</option>
+							<option label="30026">17</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_daytona2" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30030">1</option>
+							<option label="30031">2</option>
+							<option label="30032">3</option>
+							<option label="30033">4</option>
+							<option label="30034">5</option>
+							<option label="30035">6</option>
+							<option label="30036">7</option>
+							<option label="30037">8</option>
+							<option label="30038">9</option>
+							<option label="30039">10</option>
+							<option label="30040">11</option>
+							<option label="30041">12</option>
+							<option label="30042">13</option>
+							<option label="30043">14</option>
+							<option label="30044">15</option>
+							<option label="30045">16</option>
+							<option label="30046">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_dayto2pe" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+							<option label="30018">9</option>
+							<option label="30019">10</option>
+							<option label="30020">11</option>
+							<option label="30021">12</option>
+							<option label="30022">13</option>
+							<option label="30023">14</option>
+							<option label="30024">15</option>
+							<option label="30025">16</option>
+							<option label="30026">17</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_dayto2pe" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30030">1</option>
+							<option label="30031">2</option>
+							<option label="30032">3</option>
+							<option label="30033">4</option>
+							<option label="30034">5</option>
+							<option label="30035">6</option>
+							<option label="30036">7</option>
+							<option label="30037">8</option>
+							<option label="30038">9</option>
+							<option label="30039">10</option>
+							<option label="30040">11</option>
+							<option label="30041">12</option>
+							<option label="30042">13</option>
+							<option label="30043">14</option>
+							<option label="30044">15</option>
+							<option label="30045">16</option>
+							<option label="30046">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_dirtdvls" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_dirtdvls" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30048">1</option>
+							<option label="30049">2</option>
+							<option label="30050">3</option>
+							<option label="30051">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_dirtdvlsu" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_dirtdvlsu" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30048">1</option>
+							<option label="30049">2</option>
+							<option label="30050">3</option>
+							<option label="30051">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_dirtdvlsau" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_dirtdvlsau" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30048">1</option>
+							<option label="30049">2</option>
+							<option label="30050">3</option>
+							<option label="30051">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_dirtdvlsj" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_dirtdvlsj" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30048">1</option>
+							<option label="30049">2</option>
+							<option label="30050">3</option>
+							<option label="30051">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_dirtdvlsg" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_dirtdvlsg" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30048">1</option>
+							<option label="30049">2</option>
+							<option label="30050">3</option>
+							<option label="30051">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_harley" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_harley" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30053">0</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_harleya" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_harleya" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30053">0</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_lemans24" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_lemans24" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_scud" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_scud" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30030">1</option>
+							<option label="30031">2</option>
+							<option label="30032">3</option>
+							<option label="30033">4</option>
+							<option label="30034">5</option>
+							<option label="30035">6</option>
+							<option label="30036">7</option>
+							<option label="30037">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_scudau" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_scudau" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30030">1</option>
+							<option label="30031">2</option>
+							<option label="30032">3</option>
+							<option label="30033">4</option>
+							<option label="30034">5</option>
+							<option label="30035">6</option>
+							<option label="30036">7</option>
+							<option label="30037">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_scudplus" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_scudplus" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30030">1</option>
+							<option label="30031">2</option>
+							<option label="30032">3</option>
+							<option label="30033">4</option>
+							<option label="30034">5</option>
+							<option label="30035">6</option>
+							<option label="30036">7</option>
+							<option label="30037">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_scudplusa" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_scudplusa" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30030">1</option>
+							<option label="30031">2</option>
+							<option label="30032">3</option>
+							<option label="30033">4</option>
+							<option label="30034">5</option>
+							<option label="30035">6</option>
+							<option label="30036">7</option>
+							<option label="30037">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_skichamp" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_skichamp" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30053">0</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_spikeout" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_spikeout" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30058">1</option>
+							<option label="30059">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_spikeofe" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_spikeofe" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30029">0</option>
+							<option label="30058">1</option>
+							<option label="30059">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_srally2" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_srally2" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30053">0</option>
+							<option label="30030">1</option>
+							<option label="30031">2</option>
+							<option label="30032">3</option>
+							<option label="30033">4</option>
+							<option label="30060">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_von2" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_von2" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30061">1</option>
+							<option label="30062">2</option>
+							<option label="30063">3</option>
+							<option label="30064">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_von254g" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_von254g" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30061">1</option>
+							<option label="30062">2</option>
+							<option label="30063">3</option>
+							<option label="30064">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_von2a" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_von2a" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30061">1</option>
+							<option label="30062">2</option>
+							<option label="30063">3</option>
+							<option label="30064">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_von2o" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_von2o" type="string" label="30008" help="30027">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">-1</option>
+							<option label="30047">0</option>
+							<option label="30061">1</option>
+							<option label="30062">2</option>
+							<option label="30063">3</option>
+							<option label="30064">4</option>
+							<option label="30052">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_daytona" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_daytona" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30067">5</option>
+							<option label="30068">6</option>
+							<option label="30069">7</option>
+							<option label="30070">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_indy500" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_indy500" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30067">5</option>
+							<option label="30068">6</option>
+							<option label="30069">7</option>
+							<option label="30070">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_manxtt" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_manxtt" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30067">5</option>
+							<option label="30068">6</option>
+							<option label="30069">7</option>
+							<option label="30070">8</option>
+							<option label="30060">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_motoraid" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_motoraid" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30046">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_overrev" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_overrev" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_powsled" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_powsled" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_sgt24h" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_sgt24h" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_skisuprg" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_skisuprg" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_srallyc" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_srallyc" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30060">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_stcc" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_stcc" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30067">5</option>
+							<option label="30068">6</option>
+							<option label="30069">7</option>
+							<option label="30070">8</option>
+							<option label="30060">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_von" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_von" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_waverunr" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_waverunr" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_vformula" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_vformula" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_vr" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_vr" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+							<option label="30056">3</option>
+							<option label="30057">4</option>
+							<option label="30067">5</option>
+							<option label="30068">6</option>
+							<option label="30069">7</option>
+							<option label="30070">8</option>
+							<option label="30046">r</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_wingwar" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_wingwar" type="string" label="30008" help="30065">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30054">1</option>
+							<option label="30055">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_acedrive" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_acedrive" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_cybrcomm" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_cybrcomm" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_cybrcycc" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_cybrcycc" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_driveyes" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_driveyes" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_raverace" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_raverace" type="string" label="30008" help="30072">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30073">1</option>
+							<option label="30074">2</option>
+							<option label="30075">3</option>
+							<option label="30076">4</option>
+							<option label="30077">5</option>
+							<option label="30078">6</option>
+							<option label="30079">7</option>
+							<option label="30080">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_ridgera2" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_ridgera2" type="string" label="30008" help="30072">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">-1</option>
+							<option label="30073">1</option>
+							<option label="30074">2</option>
+							<option label="30075">3</option>
+							<option label="30076">4</option>
+							<option label="30077">5</option>
+							<option label="30078">6</option>
+							<option label="30079">7</option>
+							<option label="30080">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_ridgerac3m" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_ridgerac3m" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_timecrs2" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_timecrs2" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_tokyowar" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_tokyowar" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_network_cabinets_victlap" type="string" label="30005" help="30009">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30010">-1</option>
+							<option label="30010">0</option>
+							<option label="30010">1</option>
+							<option label="30011">2</option>
+							<option label="30012">3</option>
+							<option label="30013">4</option>
+							<option label="30014">5</option>
+							<option label="30015">6</option>
+							<option label="30016">7</option>
+							<option label="30017">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_automatic_network_victlap" type="string" label="30008" help="30071">
+					<level>0</level>
+					<default>-1</default>
+					<constraints>
+						<options>
+							<option label="30007">-1</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_settings" type="string" label="30081" help="30082">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_bassdx_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_bassdx_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30092">medium_easy</option>
+							<option label="30093">normal</option>
+							<option label="30094">medium_hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_getbassdx_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_getbassdx_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30092">medium_easy</option>
+							<option label="30093">normal</option>
+							<option label="30094">medium_hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_getbassur_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_getbassur_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30092">medium_easy</option>
+							<option label="30093">normal</option>
+							<option label="30094">medium_hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_getbass_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_getbass_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>medium_hard</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30092">medium_easy</option>
+							<option label="30096">normal</option>
+							<option label="30097">medium_hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_daytona2_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+							<option label="30098">korea</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_daytona2_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30101">harder</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_daytona2_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30046">live</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_daytona2_car_number" type="string" label="30105" help="30106">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30107">1</option>
+							<option label="30108">2</option>
+							<option label="30109">3</option>
+							<option label="30110">4</option>
+							<option label="30111">5</option>
+							<option label="30112">6</option>
+							<option label="30113">7</option>
+							<option label="30114">8</option>
+							<option label="30115">9</option>
+							<option label="30116">10</option>
+							<option label="30117">11</option>
+							<option label="30118">12</option>
+							<option label="30119">13</option>
+							<option label="30120">14</option>
+							<option label="30121">15</option>
+							<option label="30122">16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_daytona2_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>twin</default>
+					<constraints>
+						<options>
+							<option label="30125">deluxe</option>
+							<option label="30126">twin</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_daytona2_vocal" type="string" label="30127" help="30128">
+					<level>0</level>
+					<default>dennis</default>
+					<constraints>
+						<options>
+							<option label="30129">dennis</option>
+							<option label="30130">mitsuyoshi</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dayto2pe_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+							<option label="30098">korea</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dayto2pe_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30101">harder</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dayto2pe_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30046">live</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dayto2pe_car_number" type="string" label="30105" help="30106">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30107">1</option>
+							<option label="30108">2</option>
+							<option label="30109">3</option>
+							<option label="30110">4</option>
+							<option label="30111">5</option>
+							<option label="30112">6</option>
+							<option label="30113">7</option>
+							<option label="30114">8</option>
+							<option label="30115">9</option>
+							<option label="30116">10</option>
+							<option label="30117">11</option>
+							<option label="30118">12</option>
+							<option label="30119">13</option>
+							<option label="30120">14</option>
+							<option label="30121">15</option>
+							<option label="30122">16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dayto2pe_cabinet" type="string" label="30123" help="30131">
+					<level>0</level>
+					<default>twin</default>
+					<constraints>
+						<options>
+							<option label="30126">twin</option>
+							<option label="30132">special</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dayto2pe_vocal" type="string" label="30127" help="30128">
+					<level>0</level>
+					<default>mitsuyoshi</default>
+					<constraints>
+						<options>
+							<option label="30133">dennis</option>
+							<option label="30134">mitsuyoshi</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvls_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvls_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_9</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30144">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvls_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvls_car_number" type="string" label="30153" help="30154">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30155">1</option>
+							<option label="30156">2</option>
+							<option label="30157">3</option>
+							<option label="30158">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsu_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsu_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_9</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30144">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsu_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsu_car_number" type="string" label="30153" help="30154">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30155">1</option>
+							<option label="30156">2</option>
+							<option label="30157">3</option>
+							<option label="30158">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsau_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsau_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_9</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30144">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsau_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsau_car_number" type="string" label="30153" help="30154">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30155">1</option>
+							<option label="30156">2</option>
+							<option label="30157">3</option>
+							<option label="30158">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsj_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsj_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_9</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30144">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsj_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsj_car_number" type="string" label="30153" help="30154">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30155">1</option>
+							<option label="30156">2</option>
+							<option label="30157">3</option>
+							<option label="30158">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsg_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsg_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_9</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30144">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsg_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_dirtdvlsg_car_number" type="string" label="30153" help="30154">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30155">1</option>
+							<option label="30156">2</option>
+							<option label="30157">3</option>
+							<option label="30158">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_eca_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_ecau_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_ecaj_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_fvipers2_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30159">asia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_fvipers2_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_fvipers2o_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30159">asia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_fvipers2o_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harley_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30098">korea</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harley_difficulty" type="string" label="30089" help="30160">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30093">normal</option>
+							<option label="30161">plus_05</option>
+							<option label="30162">plus_10</option>
+							<option label="30163">plus_15</option>
+							<option label="30164">plus_20</option>
+							<option label="30165">minus_10</option>
+							<option label="30166">minus_05</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harley_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>stand_alone</default>
+					<constraints>
+						<options>
+							<option label="30167">stand_alone</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harley_car_number" type="string" label="30168" help="30169">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30170">1</option>
+							<option label="30074">2</option>
+							<option label="30075">3</option>
+							<option label="30076">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harley_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>deluxe</default>
+					<constraints>
+						<options>
+							<option label="30171">deluxe</option>
+							<option label="30172">standard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harleya_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30098">korea</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harleya_difficulty" type="string" label="30089" help="30160">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30093">normal</option>
+							<option label="30161">plus_05</option>
+							<option label="30162">plus_10</option>
+							<option label="30163">plus_15</option>
+							<option label="30164">plus_20</option>
+							<option label="30165">minus_10</option>
+							<option label="30166">minus_05</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harleya_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>stand_alone</default>
+					<constraints>
+						<options>
+							<option label="30167">stand_alone</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harleya_car_number" type="string" label="30168" help="30169">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30170">1</option>
+							<option label="30074">2</option>
+							<option label="30075">3</option>
+							<option label="30076">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_harleya_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>deluxe</default>
+					<constraints>
+						<options>
+							<option label="30171">deluxe</option>
+							<option label="30172">standard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lamachin_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lamachin_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_5</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30173">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lamachin_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>standard</default>
+					<constraints>
+						<options>
+							<option label="30174">standard</option>
+							<option label="30125">deluxe</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lamachin_provide_calibration_data" type="string" label="30175" help="30176">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30177">disabled</option>
+							<option label="30178">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lemans24_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lemans24_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_8</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30179">level_8</option>
+							<option label="30180">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lemans24_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lemans24_car_number" type="string" label="30168" help="30181">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30170">1</option>
+							<option label="30074">2</option>
+							<option label="30075">3</option>
+							<option label="30076">4</option>
+							<option label="30052">satellite</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lemans24_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>twin_lemans</default>
+					<constraints>
+						<options>
+							<option label="30182">twin_lemans</option>
+							<option label="30183">twin_normal</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lemans24_special_car" type="string" label="30184" help="30185">
+					<level>0</level>
+					<default>none</default>
+					<constraints>
+						<options>
+							<option label="30186">mclaren</option>
+							<option label="30187">skyline</option>
+							<option label="30188">ferrari</option>
+							<option label="30189">porsche</option>
+							<option label="30190">mazda</option>
+							<option label="30191">sauber</option>
+							<option label="30192">none</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lostwsga_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lostwsga_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_8</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30179">level_8</option>
+							<option label="30180">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_lostwsga_provide_calibration_data" type="string" label="30175" help="30176">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30177">disabled</option>
+							<option label="30178">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_magtruck_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_magtruck_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_8</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30179">level_8</option>
+							<option label="30180">level_9</option>
+							<option label="30145">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_magtruck_christmas_mode" type="string" label="30193" help="30194">
+					<level>0</level>
+					<default>off</default>
+					<constraints>
+						<options>
+							<option label="30195">off</option>
+							<option label="30196">on</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhun_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+							<option label="30098">korea</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhun_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhun_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>deluxe</default>
+					<constraints>
+						<options>
+							<option label="30171">deluxe</option>
+							<option label="30172">standard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhun_provide_calibration_data" type="string" label="30175" help="30176">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30177">disabled</option>
+							<option label="30178">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhuna_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+							<option label="30098">korea</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhuna_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhuna_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>deluxe</default>
+					<constraints>
+						<options>
+							<option label="30171">deluxe</option>
+							<option label="30172">standard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_oceanhuna_provide_calibration_data" type="string" label="30175" help="30176">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30177">disabled</option>
+							<option label="30178">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scud_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scud_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scud_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scud_car_number" type="string" label="30105" help="30106">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30107">1</option>
+							<option label="30108">2</option>
+							<option label="30109">3</option>
+							<option label="30110">4</option>
+							<option label="30111">5</option>
+							<option label="30112">6</option>
+							<option label="30113">7</option>
+							<option label="30114">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scud_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>twin</default>
+					<constraints>
+						<options>
+							<option label="30125">deluxe</option>
+							<option label="30126">twin</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudau_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudau_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudau_car_number" type="string" label="30105" help="30106">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30107">1</option>
+							<option label="30108">2</option>
+							<option label="30109">3</option>
+							<option label="30110">4</option>
+							<option label="30111">5</option>
+							<option label="30112">6</option>
+							<option label="30113">7</option>
+							<option label="30114">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudau_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>twin</default>
+					<constraints>
+						<options>
+							<option label="30125">deluxe</option>
+							<option label="30126">twin</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scuddx_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scuddx_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scuddxo_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scuddxo_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplus_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplus_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplus_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplus_car_number" type="string" label="30105" help="30106">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30107">1</option>
+							<option label="30108">2</option>
+							<option label="30109">3</option>
+							<option label="30110">4</option>
+							<option label="30111">5</option>
+							<option label="30112">6</option>
+							<option label="30113">7</option>
+							<option label="30114">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplus_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>twin</default>
+					<constraints>
+						<options>
+							<option label="30125">deluxe</option>
+							<option label="30126">twin</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplusa_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplusa_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplusa_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplusa_car_number" type="string" label="30105" help="30106">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30107">1</option>
+							<option label="30108">2</option>
+							<option label="30109">3</option>
+							<option label="30110">4</option>
+							<option label="30111">5</option>
+							<option label="30112">6</option>
+							<option label="30113">7</option>
+							<option label="30114">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_scudplusa_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>twin</default>
+					<constraints>
+						<options>
+							<option label="30125">deluxe</option>
+							<option label="30126">twin</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_skichamp_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30098">korea</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_skichamp_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>stand_alone</default>
+					<constraints>
+						<options>
+							<option label="30167">stand_alone</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_skichamp_car_number" type="string" label="30168" help="30169">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30170">1</option>
+							<option label="30074">2</option>
+							<option label="30075">3</option>
+							<option label="30076">4</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_spikeofe_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_spikeofe_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30198">easiest</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_spikeofe_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_spikeout_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_spikeout_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30198">easiest</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_spikeout_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>single</default>
+					<constraints>
+						<options>
+							<option label="30104">single</option>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30088">australia</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2_link_mode" type="string" label="30199" help="30103">
+					<level>0</level>
+					<default>stand_alone</default>
+					<constraints>
+						<options>
+							<option label="30167">stand_alone</option>
+							<option label="30200">master_car_1</option>
+							<option label="30201">slave_car_2</option>
+							<option label="30202">slave_car_3</option>
+							<option label="30203">slave_car_4</option>
+							<option label="30060">relay</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>deluxe</default>
+					<constraints>
+						<options>
+							<option label="30204">twin</option>
+							<option label="30171">deluxe</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2_default_view" type="string" label="30205" help="30206">
+					<level>0</level>
+					<default>driver</default>
+					<constraints>
+						<options>
+							<option label="30207">driver</option>
+							<option label="30208">behind</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2dx_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30088">australia</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2dx_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_srally2dx_default_view" type="string" label="30205" help="30206">
+					<level>0</level>
+					<default>driver</default>
+					<constraints>
+						<options>
+							<option label="30207">driver</option>
+							<option label="30208">behind</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgy_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30088">australia</option>
+							<option label="30098">korea</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgy_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgy_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>upright</default>
+					<constraints>
+						<options>
+							<option label="30209">upright</option>
+							<option label="30125">deluxe</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgy_lever_feedback" type="string" label="30210" help="30211">
+					<level>0</level>
+					<default>enable</default>
+					<constraints>
+						<options>
+							<option label="30212">enable</option>
+							<option label="30213">disable</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgy_provide_calibration_data" type="string" label="30175" help="30176">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30177">disabled</option>
+							<option label="30178">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgya_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30088">australia</option>
+							<option label="30098">korea</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgya_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30091">very_easy</option>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30095">very_hard</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgya_cabinet" type="string" label="30123" help="30124">
+					<level>0</level>
+					<default>upright</default>
+					<constraints>
+						<options>
+							<option label="30209">upright</option>
+							<option label="30125">deluxe</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgya_lever_feedback" type="string" label="30210" help="30211">
+					<level>0</level>
+					<default>enable</default>
+					<constraints>
+						<options>
+							<option label="30212">enable</option>
+							<option label="30213">disable</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_swtrilgya_provide_calibration_data" type="string" label="30175" help="30176">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30177">disabled</option>
+							<option label="30178">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30159">asia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3a_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3a_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3c_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30159">asia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3c_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3tb_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30159">asia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vf3tb_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_10</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30180">level_9</option>
+							<option label="30214">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2_car_number" type="string" label="30215" help="30216">
+					<level>0</level>
+					<default>seat_a</default>
+					<constraints>
+						<options>
+							<option label="30217">seat_a</option>
+							<option label="30218">seat_b</option>
+							<option label="30219">seat_c</option>
+							<option label="30220">seat_d</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2_display_type" type="string" label="30221" help="30222">
+					<level>0</level>
+					<default>crt</default>
+					<constraints>
+						<options>
+							<option label="30223">crt</option>
+							<option label="30224">projector</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von254g_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von254g_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_10</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30180">level_9</option>
+							<option label="30214">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von254g_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von254g_car_number" type="string" label="30215" help="30216">
+					<level>0</level>
+					<default>seat_a</default>
+					<constraints>
+						<options>
+							<option label="30217">seat_a</option>
+							<option label="30218">seat_b</option>
+							<option label="30219">seat_c</option>
+							<option label="30220">seat_d</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von254g_display_type" type="string" label="30221" help="30222">
+					<level>0</level>
+					<default>crt</default>
+					<constraints>
+						<options>
+							<option label="30223">crt</option>
+							<option label="30224">projector</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2a_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2a_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_10</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30180">level_9</option>
+							<option label="30214">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2a_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2a_car_number" type="string" label="30215" help="30216">
+					<level>0</level>
+					<default>seat_a</default>
+					<constraints>
+						<options>
+							<option label="30217">seat_a</option>
+							<option label="30218">seat_b</option>
+							<option label="30219">seat_c</option>
+							<option label="30220">seat_d</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2a_display_type" type="string" label="30221" help="30222">
+					<level>0</level>
+					<default>crt</default>
+					<constraints>
+						<options>
+							<option label="30223">crt</option>
+							<option label="30224">projector</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2o_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+							<option label="30088">australia</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2o_difficulty" type="string" label="30089" help="30135">
+					<level>0</level>
+					<default>level_10</default>
+					<constraints>
+						<options>
+							<option label="30136">level_1</option>
+							<option label="30137">level_2</option>
+							<option label="30138">level_3</option>
+							<option label="30139">level_4</option>
+							<option label="30140">level_5</option>
+							<option label="30141">level_6</option>
+							<option label="30142">level_7</option>
+							<option label="30143">level_8</option>
+							<option label="30180">level_9</option>
+							<option label="30214">level_10</option>
+							<option label="30146">level_11</option>
+							<option label="30147">level_12</option>
+							<option label="30148">level_13</option>
+							<option label="30149">level_14</option>
+							<option label="30150">level_15</option>
+							<option label="30151">level_16</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2o_link_mode" type="string" label="30102" help="30103">
+					<level>0</level>
+					<default>no_link</default>
+					<constraints>
+						<options>
+							<option label="30058">master</option>
+							<option label="30059">slave</option>
+							<option label="30052">satellite</option>
+							<option label="30152">no_link</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2o_car_number" type="string" label="30215" help="30216">
+					<level>0</level>
+					<default>seat_a</default>
+					<constraints>
+						<options>
+							<option label="30217">seat_a</option>
+							<option label="30218">seat_b</option>
+							<option label="30219">seat_c</option>
+							<option label="30220">seat_d</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_von2o_display_type" type="string" label="30221" help="30222">
+					<level>0</level>
+					<default>crt</default>
+					<constraints>
+						<options>
+							<option label="30223">crt</option>
+							<option label="30224">projector</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs2_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30087">export</option>
+							<option label="30086">usa</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs2_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs215_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30087">export</option>
+							<option label="30086">usa</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs215_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs215o_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs298_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30085">japan</option>
+							<option label="30086">usa</option>
+							<option label="30088">australia</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs298_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs29815_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs2v991_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs2v991_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs299a_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs299a_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs299_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs299_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs299j_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs29915_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs29915_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs29915a_country" type="string" label="30083" help="30084">
+					<level>0</level>
+					<default>export</default>
+					<constraints>
+						<options>
+							<option label="30086">usa</option>
+							<option label="30087">export</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs29915a_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_nvram_vs29915j_difficulty" type="string" label="30089" help="30090">
+					<level>0</level>
+					<default>normal</default>
+					<constraints>
+						<options>
+							<option label="30099">easy</option>
+							<option label="30093">normal</option>
+							<option label="30100">hard</option>
+							<option label="30197">hardest</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_forest_course" type="string" label="30225" help="30226">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_debug_menu" type="string" label="30227" help="30228">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_link_cable" type="string" label="30229" help="30230">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30231">enabled</option>
+							<option label="30028">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="video" label="30232" help="30233">
+			<group id="1">
+				<setting id="supermodel_resolution" type="string" label="30234" help="30235">
+					<level>0</level>
+					<default>native</default>
+					<constraints>
+						<options>
+							<option label="30236">half</option>
+							<option label="30237">native</option>
+							<option label="30238">2x</option>
+							<option label="30239">3x</option>
+							<option label="30240">4x</option>
+							<option label="30241">8x</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_timing_overlay" type="string" label="30242" help="30243">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_upscale_mode" type="string" label="30244" help="30245">
+					<level>0</level>
+					<default>2</default>
+					<constraints>
+						<options>
+							<option label="30246">0</option>
+							<option label="30247">1</option>
+							<option label="30248">2</option>
+							<option label="30249">3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_renderer" type="string" label="30250" help="30251">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30252">auto</option>
+							<option label="30253">opengl</option>
+							<option label="30254">arb2</option>
+							<option label="30255">vulkan</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_arb2_tier" type="string" label="30256" help="30257">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30252">auto</option>
+							<option label="30258">arb</option>
+							<option label="30259">nv4</option>
+							<option label="30260">nv5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_edge_antialiasing" type="string" label="30261" help="30262">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_quad_rendering" type="string" label="30263" help="30264">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_crt_colors" type="string" label="30265" help="30266">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30192">0</option>
+							<option label="30267">1</option>
+							<option label="30268">2</option>
+							<option label="30269">3</option>
+							<option label="30270">4</option>
+							<option label="30271">5</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_supersampling" type="string" label="30272" help="30273">
+					<level>0</level>
+					<default>1</default>
+					<constraints>
+						<options>
+							<option label="30274">1</option>
+							<option label="30275">2</option>
+							<option label="30276">3</option>
+							<option label="30277">4</option>
+							<option label="30278">5</option>
+							<option label="30279">6</option>
+							<option label="30280">7</option>
+							<option label="30281">8</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_aspect_ratio" type="string" label="30282" help="30283">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30252">auto</option>
+							<option label="30284">4_3</option>
+							<option label="30285">16_9</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_wide_screen" type="string" label="30286" help="30287">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="30028">disabled</option>
+							<option label="30288">enabled</option>
+							<option label="30289">wide_background</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_no_white_flash" type="string" label="30290" help="30291">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_av_timing" type="string" label="30292" help="30293">
+					<level>0</level>
+					<default>60hz</default>
+					<constraints>
+						<options>
+							<option label="30294">60hz</option>
+							<option label="30295">native</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_crosshairs" type="string" label="30296" help="30297">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30066">auto</option>
+							<option label="30028">0</option>
+							<option label="30298">1</option>
+							<option label="30299">2</option>
+							<option label="30300">3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="audio" label="30301" help="30302">
+			<group id="1">
+				<setting id="supermodel_sound_enable" type="string" label="30303" help="30304">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_sound_volume" type="string" label="30305" help="30306">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30307">0</option>
+							<option label="30308">10</option>
+							<option label="30309">20</option>
+							<option label="30310">30</option>
+							<option label="30311">40</option>
+							<option label="30312">50</option>
+							<option label="30313">60</option>
+							<option label="30314">70</option>
+							<option label="30315">80</option>
+							<option label="30316">90</option>
+							<option label="30317">100</option>
+							<option label="30318">110</option>
+							<option label="30319">120</option>
+							<option label="30320">130</option>
+							<option label="30321">140</option>
+							<option label="30322">150</option>
+							<option label="30323">160</option>
+							<option label="30324">170</option>
+							<option label="30325">180</option>
+							<option label="30326">190</option>
+							<option label="30327">200</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_music_volume" type="string" label="30328" help="30329">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30307">0</option>
+							<option label="30308">10</option>
+							<option label="30309">20</option>
+							<option label="30310">30</option>
+							<option label="30311">40</option>
+							<option label="30312">50</option>
+							<option label="30313">60</option>
+							<option label="30314">70</option>
+							<option label="30315">80</option>
+							<option label="30316">90</option>
+							<option label="30317">100</option>
+							<option label="30318">110</option>
+							<option label="30319">120</option>
+							<option label="30320">130</option>
+							<option label="30321">140</option>
+							<option label="30322">150</option>
+							<option label="30323">160</option>
+							<option label="30324">170</option>
+							<option label="30325">180</option>
+							<option label="30326">190</option>
+							<option label="30327">200</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="input" label="30330" help="30331">
+			<group id="1">
+				<setting id="supermodel_service_buttons" type="string" label="30332" help="30333">
+					<level>0</level>
+					<default>sticks</default>
+					<constraints>
+						<options>
+							<option label="30334">sticks</option>
+							<option label="30335">shoulders</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_driving_layout" type="string" label="30336" help="30337">
+					<level>0</level>
+					<default>triggers_hgate</default>
+					<constraints>
+						<options>
+							<option label="30338">triggers_hgate</option>
+							<option label="30339">default</option>
+							<option label="30340">triggers</option>
+							<option label="30341">triggers_seq</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_gun_input" type="string" label="30342" help="30343">
+					<level>0</level>
+					<default>hybrid</default>
+					<constraints>
+						<options>
+							<option label="30344">hybrid</option>
+							<option label="30345">lightgun</option>
+							<option label="30346">mouse_analog</option>
+							<option label="30347">mouse</option>
+							<option label="30348">analog</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_offscreen_reload_shortcut" type="string" label="30349" help="30350">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_mouse_edge_offscreen_reload" type="string" label="30351" help="30352">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_star_wars_input" type="string" label="30353" help="30354">
+					<level>0</level>
+					<default>hybrid</default>
+					<constraints>
+						<options>
+							<option label="30344">hybrid</option>
+							<option label="30345">lightgun</option>
+							<option label="30346">mouse_analog</option>
+							<option label="30347">mouse</option>
+							<option label="30355">analog</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_star_wars_upright_x_inversion" type="string" label="30356" help="30357">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="305">enabled</option>
+							<option label="13106">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_force_feedback" type="string" label="30358" help="30359">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_steering_response" type="string" label="30360" help="30361">
+					<level>0</level>
+					<default>linear</default>
+					<constraints>
+						<options>
+							<option label="30362">linear</option>
+							<option label="30363">progressive</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_steering_output_range" type="string" label="30364" help="30365">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30312">50</option>
+							<option label="30313">60</option>
+							<option label="30366">63</option>
+							<option label="30314">70</option>
+							<option label="30315">80</option>
+							<option label="30316">90</option>
+							<option label="30317">100</option>
+							<option label="30318">110</option>
+							<option label="30319">120</option>
+							<option label="30320">130</option>
+							<option label="30321">140</option>
+							<option label="30322">150</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_accelerator_output_range" type="string" label="30367" help="30368">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30312">50</option>
+							<option label="30313">60</option>
+							<option label="30314">70</option>
+							<option label="30369">75.3</option>
+							<option label="30315">80</option>
+							<option label="30316">90</option>
+							<option label="30317">100</option>
+							<option label="30318">110</option>
+							<option label="30319">120</option>
+							<option label="30320">130</option>
+							<option label="30321">140</option>
+							<option label="30322">150</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_brake_output_range" type="string" label="30370" help="30371">
+					<level>0</level>
+					<default>100</default>
+					<constraints>
+						<options>
+							<option label="30312">50</option>
+							<option label="30313">60</option>
+							<option label="30314">70</option>
+							<option label="30369">75.3</option>
+							<option label="30315">80</option>
+							<option label="30316">90</option>
+							<option label="30317">100</option>
+							<option label="30318">110</option>
+							<option label="30319">120</option>
+							<option label="30320">130</option>
+							<option label="30321">140</option>
+							<option label="30322">150</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+		<category id="cpu" label="30372" help="30373">
+			<group id="1">
+				<setting id="supermodel_frameskip" type="string" label="30374" help="30375">
+					<level>0</level>
+					<default>0</default>
+					<constraints>
+						<options>
+							<option label="30028">0</option>
+							<option label="30376">1</option>
+							<option label="30377">2</option>
+							<option label="30378">3</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_ppc_frequency" type="string" label="30379" help="30380">
+					<level>0</level>
+					<default>auto</default>
+					<constraints>
+						<options>
+							<option label="30381">auto</option>
+							<option label="30382">25</option>
+							<option label="30383">33</option>
+							<option label="30384">50</option>
+							<option label="30385">66</option>
+							<option label="30386">70</option>
+							<option label="30387">100</option>
+							<option label="30388">133</option>
+							<option label="30389">166</option>
+							<option label="30390">200</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_emulation_threading" type="string" label="30391" help="30392">
+					<level>0</level>
+					<default>multi_gpu</default>
+					<constraints>
+						<options>
+							<option label="30393">single</option>
+							<option label="30394">multi</option>
+							<option label="30395">multi_gpu</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="supermodel_jit_enable" type="string" label="30396" help="30397">
+					<level>0</level>
+					<default>enabled</default>
+					<constraints>
+						<options>
+							<option label="30231">enabled</option>
+							<option label="30398">disabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+			</group>
+		</category>
+	</section>
+</settings>
