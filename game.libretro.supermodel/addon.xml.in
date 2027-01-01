@@ -20,6 +20,10 @@
 		<license>GPLv3</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.supermodel</source>
+		<assets>
+			<icon>resources/icon.png</icon>
+		</assets>
 		<summary lang="en_GB">Sega - Model 3 (Supermodel)</summary>
+		<description lang="en_GB">A port of the Supermodel Sega Model 3 arcade emulator to libretro.[CR][CR]Games must be MAME-style Model 3 ROM sets in zip files.</description>
 	</extension>
 </addon>
